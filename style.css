@@ -70,3 +70,7 @@ kbd{display:inline-grid;place-items:center;min-width:19px;height:20px;padding:0 
 .hide-hud .service{visibility:hidden}#scene canvas.looking{cursor:none}
 @media(max-width:650px){.service{top:64px;left:12px;padding:6px 8px;max-width:calc(100% - 154px)}.service-head,#service-stop{font-size:12px}#service-detail{font-size:10px}}
 @media(max-width:1090px){.guide span:last-child{display:none}}
+
+.tools [data-signal][aria-pressed="true"]{border-color:#e8a244}
+.tools [data-signal].lit{background:#744408;color:#ffe0a1}
+@media(max-width:650px){.tools [data-signal] kbd{display:none}}

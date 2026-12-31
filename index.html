@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#12131e">
   <title>Last Fare • Shinjuku Free Drive</title>
-  <link rel="stylesheet" href="./style.css">
-  <script src="./game.js?v=reverse-lights" defer></script>
+  <link rel="stylesheet" href="./style.css?v=turn-signals">
+  <script src="./game.js?v=turn-signals" defer></script>
 </head>
 <body>
   <main id="game" aria-label="Last Fare driving simulator">
@@ -31,6 +31,8 @@
       <div class="odometer"><span>TRIP</span><output id="distance">0.00 km</output></div>
     </section>
     <nav class="tools" aria-label="ตัวควบคุม">
+      <button data-signal="left" aria-label="ไฟเลี้ยวซ้าย (Z)" title="ไฟเลี้ยวซ้าย (Z)" aria-pressed="false"><kbd>Z</kbd>◀</button>
+      <button data-signal="right" aria-label="ไฟเลี้ยวขวา (X)" title="ไฟเลี้ยวขวา (X)" aria-pressed="false"><kbd>X</kbd>▶</button>
       <button id="camera" title="เปลี่ยนกล้อง (C)"><kbd>C</kbd><span id="camera-label">ห้องคนขับ</span></button>
       <button id="reset" title="กลับจุดเริ่ม (R)"><kbd>R</kbd><span>กลับจุดเริ่ม</span></button>
     </nav>
