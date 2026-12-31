@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12131e">
+  <title>Last Fare • Shinjuku Free Drive</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./game.js" defer></script>
+</head>
+<body>
+  <main id="game" aria-label="Last Fare driving simulator">
+    <div id="scene"></div>
+    <div class="vignette"></div>
+    <header class="brand">
+      <span class="mark" aria-hidden="true">終</span>
+      <div><h1>LAST FARE</h1><p>SHINJUKU <span> / </span> FREE DRIVE</p></div>
+    </header>
+    <aside id="service" class="service" hidden aria-label="ผู้โดยสารและค่าโดยสาร">
+      <div class="service-head"><span id="service-code">空車</span><strong id="service-title">รอผู้โดยสาร</strong></div>
+      <div id="service-stop"></div><div id="service-detail"></div>
+    </aside>
+    <section class="navigation" aria-label="แผนที่">
+      <div class="map-heading"><span>TOKYO / 新宿</span><span id="district">KABUKICHO</span></div>
+      <canvas id="map" width="340" height="280" aria-label="แผนที่ย่านชินจูกุ"></canvas>
+      <div class="map-footer"><span id="location">歌舞伎町一番街</span><span>▲ N</span></div>
+    </section>
+    <section class="instrument" aria-label="ความเร็วและเกียร์">
+      <div id="gear" class="gear">D</div>
+      <div class="speed"><strong id="speed">0</strong><span>km/h</span></div>
+      <div class="odometer"><span>TRIP</span><output id="distance">0.00 km</output></div>
+    </section>
+    <nav class="tools" aria-label="ตัวควบคุม">
+      <button id="camera" title="เปลี่ยนกล้อง (C)"><kbd>C</kbd><span id="camera-label">ห้องคนขับ</span></button>
+      <button id="reset" title="กลับจุดเริ่ม (R)"><kbd>R</kbd><span>กลับจุดเริ่ม</span></button>
+    </nav>
+    <div class="guide"><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd><span>ขับ</span><kbd>SPACE</kbd><span>เบรก</span><span>คลิกแล้วขยับเมาส์เพื่อมองรอบรถ · Esc คืนมุม</span></div>
+    <div class="touch" aria-label="ปุ่มขับรถ">
+      <div><button data-key="ArrowLeft" aria-label="ซ้าย">◀</button><button data-key="ArrowRight" aria-label="ขวา">▶</button></div>
+      <div><button data-key="ArrowDown" aria-label="ถอย">▼</button><button data-key="Space" aria-label="เบรก">■</button><button data-key="ArrowUp" aria-label="เร่ง">▲</button></div>
+    </div>
+    <div class="intro" id="intro">
+      <div class="ticket">
+        <p class="ticket-place">東京 · 新宿 · 歌舞伎町</p>
+        <h2>ขับแท็กซี่<br>เที่ยวชินจูกุ</h2>
+        <p>ขับอิสระ หรือจอดชิดซ้ายรับคนที่โบกมือ<br>คลิกแล้วขยับเมาส์เพื่อหันมอง กด Esc เพื่อมองตรง</p>
+        <button id="start">เริ่มขับ <span>→</span></button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
