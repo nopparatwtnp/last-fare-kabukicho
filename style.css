@@ -76,4 +76,6 @@ kbd{display:inline-grid;place-items:center;min-width:19px;height:20px;padding:0 
 @media(max-width:650px){.tools [data-signal] kbd{display:none}}
 
 #low-beams[aria-pressed="true"]{background:#215146;color:#ddfff4;border-color:#83c6ae}
-@media(max-width:650px){#low-beams{font-size:11px}#low-beams kbd{display:none}}
+@media(max-width:650px){#low-beams,#high-beams{font-size:11px}#low-beams kbd,#high-beams kbd{display:none}}
+
+#high-beams[aria-pressed="true"]{background:#174580;color:#edf7ff;border-color:#80baff}
