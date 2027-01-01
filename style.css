@@ -85,4 +85,6 @@ kbd{display:inline-grid;place-items:center;min-width:19px;height:20px;padding:0 
 
 #fog-lights[aria-pressed="true"]{background:#215146;color:#ddfff4;border-color:#83c6ae}
 @media(min-width:651px){.guide{bottom:78px}}
-@media(max-width:650px){#fog-lights{font-size:11px}#fog-lights kbd{display:none}.tools{max-width:calc(100% - 24px);flex-wrap:wrap;justify-content:flex-end}.instrument{bottom:116px}}
+@media(max-width:650px){#fog-lights,#rear-fog{font-size:11px}#fog-lights kbd,#rear-fog kbd{display:none}.tools{max-width:calc(100% - 24px);flex-wrap:wrap;justify-content:flex-end}.instrument{bottom:116px}}
+
+#rear-fog[aria-pressed="true"]{background:#78232a;color:#fff1ec;border-color:#df857e}
