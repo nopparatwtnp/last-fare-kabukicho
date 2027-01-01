@@ -74,3 +74,6 @@ kbd{display:inline-grid;place-items:center;min-width:19px;height:20px;padding:0 
 .tools [data-signal][aria-pressed="true"]{border-color:#e8a244}
 .tools [data-signal].lit{background:#744408;color:#ffe0a1}
 @media(max-width:650px){.tools [data-signal] kbd{display:none}}
+
+#low-beams[aria-pressed="true"]{background:#215146;color:#ddfff4;border-color:#83c6ae}
+@media(max-width:650px){#low-beams{font-size:11px}#low-beams kbd{display:none}}
