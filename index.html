@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#12131e">
   <title>Last Fare • Shinjuku Free Drive</title>
-  <link rel="stylesheet" href="./style.css?v=rear-fog">
-  <script src="./game.js?v=low-beam-indicator" defer></script>
+  <link rel="stylesheet" href="./style.css?v=position-lamps">
+  <script src="./game.js?v=position-lamps" defer></script>
 </head>
 <body>
   <main id="game" aria-label="Last Fare driving simulator">
@@ -34,6 +34,7 @@
       <button data-signal="left" aria-label="ไฟเลี้ยวซ้าย (Z)" title="ไฟเลี้ยวซ้าย (Z)" aria-pressed="false"><kbd>Z</kbd>◀</button>
       <button data-signal="right" aria-label="ไฟเลี้ยวขวา (X)" title="ไฟเลี้ยวขวา (X)" aria-pressed="false"><kbd>X</kbd>▶</button>
       <button data-signal="hazard" aria-label="ไฟฉุกเฉิน (V)" title="ไฟฉุกเฉิน (V)" aria-pressed="false"><kbd>V</kbd>△</button>
+      <button id="position-lights" title="ไฟหรี่หน้า (P)" aria-label="ไฟหรี่หน้า (P)" aria-pressed="false"><kbd>P</kbd>ไฟหรี่</button>
       <button id="low-beams" title="ไฟต่ำ (L)" aria-label="ไฟต่ำ (L)" aria-pressed="false"><kbd>L</kbd>ไฟต่ำ</button>
       <button id="high-beams" title="สลับไฟสูง / ไฟต่ำ (B)" aria-label="ไฟสูง (B)" aria-pressed="false"><kbd>B</kbd>ไฟสูง</button>
       <button id="flash-beams" title="กดค้างเพื่อกระพริบไฟสูง (F)" aria-label="กดค้างเพื่อกระพริบไฟสูง (F)" aria-pressed="false"><kbd>F</kbd>กระพริบ</button>
